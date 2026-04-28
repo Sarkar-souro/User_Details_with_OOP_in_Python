@@ -165,4 +165,4 @@ This project demonstrates that even simple programs can be written using **profe
 ## Author
 
 Sourojit Sarkar  
-BCA Student |
+Python Developer |
